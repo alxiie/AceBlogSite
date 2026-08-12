@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ace's Blog</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Lora:wght@400;500;600&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+        <!-- BGM Loop -->
+        <audio id="bgm" loop>
+            <source src="audio/bgm.mp3" type="audio/mpeg">
+        </audio>
+
+    <!-- Main Website -->
+    <div class="website">
+
+        <!-- ================= TOP MESSAGE ================= -->
+
+        <header class="top-message">
+
+            <div class="top-icon">
+                🌸
+            </div>
+
+            <div class="top-small">
+                daniellelauriceamora2@gmail.com
+            </div>
+
+            <div class="top-text">
+                Philippians 4:13
+            </div>
+
+
+                <!-- BGM -->
+
+                <div class="bgm-player">
+
+                    <span class="bgm-label">🎵 BGM</span>
+
+                        <button id="bgmButton" onclick="toggleBGM(event)">
+        ▶
+                    </button>
+
+                </div>
+
+        </header>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="hero-background">
+
+                <div class="hero-quote">
+                    I love Pink, I love Food, and I especially love my Dog!!!<br>
+                    Along with my stuff toys and squishies!!!
+                </div>
+
+                <div class="deer">
+                    <img src="images/deer.png" alt="Deer">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="content">
+
+            <!-- ================= LEFT COLUMN ================= -->
+
+            <aside class="left-column">
+
+                <!-- Profile -->
+
+                <div class="profile">
+
+                    <div class="profile-picture">
+                        <img src="images/profile.jpg" alt="Profile picture">
+                    </div>
+
+                </div>
+
+
+                <!-- Social Links -->
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/itsacerwar_?igsh=dWJ0aG45cmlha3lh"
+                       target="_blank"
+                       class="social-button">
+
+                        <span class="social-icon">🅾</span>
+                        <span>Instagram</span>
+
+                        <span class="heart">♡</span>
+
+                    </a>
+
+
+                    <a href="#"
+                        class="social-button"
+                        onclick="copyDiscord(event)">
+
+                        <span class="social-icon">◉</span>
+                        <span>Alxcii_e</span>
+
+                        <span class="heart">♡</span>
+
+                    </a>
+
+
+                    <a href="https://www.youtube.com/@ItsAlxciie"
+                       target="_blank"
+                       class="social-button">
+
+                        <span class="social-icon">▶</span>
+                        <span>YouTube</span>
+
+                        <span class="heart">♡</span>
+
+                    </a>
+
+
+                    <a href="portfolio.html"
+                       class="social-button">
+
+                        <span class="social-icon">🎨</span>
+                        <span>Portfolio</span>
+
+                        <span class="heart">♡</span>
+
+                    </a>
+
+                    <a href="lucio.html"
+                       class="social-button">
+
+                        <span class="social-icon">🐶</span>
+                        <span>Lucio</span>
+
+                        <span class="heart">♡</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Divider -->
+
+                <div class="decorative-line">
+                    🌷　🌷　🌷　🌷
+                </div>
+
+
+                <!-- Useless Info -->
+
+                <section class="info-section">
+
+                    <h2>About me:</h2>
+
+                    <p>
+                        My name is Ace, and I am 20 years old. 
+                        I enjoy expressing myself through creativity, entertainment, and the things I love. 
+                        One of the most important parts of my life is my dog, Lucio, whom I love very much. 
+                        I also really love the color pink because it reflects my fun, cheerful, and creative side.
+                        I have many hobbies that I enjoy during my free time. 
+                        I love playing badminton, digital drawing, watching movies, playing online games, 
+                        reading, singing, and eating different kinds of food. 
+                        I also love makeup, as it allows me to be creative, 
+                        experiment with different looks, and express my personality. 
+                        All of these hobbies make my free time more enjoyable and allow me to express different sides of myself.
+                    </p>
+
+                </section>
+
+
+                <div class="bows">
+                    💮　💮　💮　💮
+                </div>
+
+            </aside>
+
+
+            <!-- ================= RIGHT COLUMN ================= -->
+
+            <section class="right-column">
+
+                <!-- Profile Name -->
+
+                <section class="intro">
+
+                    <h1>Acie!</h1>
+
+                    <p class="details">
+                        20 | she/her | Filipina
+                    </p>
+
+                </section>
+
+
+                <!-- About Me -->
+
+                <section class="about">
+
+                    <div class="about-title">
+
+                        <span class="about-icon">
+                            🐕
+                        </span>
+
+                        <h2>My Zodiac Personality!</h2>
+
+                    </div>
+
+
+                    <p>
+                        My Sun Sign is Capricorn ♑, Rising Sign is Virgo ♍, and Moon Sign is Leo ♌. 
+                        These signs describe me as a practical, organized, and responsible person, 
+                        while also having a creative, expressive, and warm personality. 
+                        I may seem calm and serious at first, but I am actually very loyal, 
+                        passionate, and enjoy being appreciated. 
+                        Overall, I see myself as someone who stays grounded while still enjoying creativity, 
+                        entertainment, and the things I love—especially my dog Lucio, my hobbies, 
+                        and the little things that make me happy.
+                        
+                    </p>
+
+                </section>
+
+
+                <!-- Decorative character -->
+
+                <div class="small-character">
+                    🩷
+                </div>
+
+
+                <!-- Anonymous Message -->
+
+                <section class="message-box">
+
+                    <div class="message-toolbar">
+
+                        <button onclick="undoMessage()">
+                            ↶
+                        </button>
+
+                        <div class="slider-container">
+                            <input
+                                type="range"
+                                min="0"
+                                max="100"
+                                value="50"
+                                id="sizeSlider"
+                            >
+                        </div>
+
+                        <button onclick="changeColor()">
+                            🌈
+                        </button>
+
+                    </div>
+
+
+                    <textarea
+                        id="anonymousMessage"
+                        placeholder="Write something anonymously..."
+                    ></textarea>
+
+
+                    <button
+                        class="send-button"
+                        onclick="sendAnonymousMessage()"
+                    >
+                        Send anonymously 🌸 🥺
+                    </button>
+
+                </section>
+
+
+                <!-- Spotify -->
+
+                <section class="spotify-section">
+
+                    <h2>
+                        ↓ Click for my favorite Spotify Playlist!
+                    </h2>
+
+                 <a
+                    href="https://open.spotify.com/playlist/5HUoUACNeMyxZZZNovsTNI?si=gszg1YKZS86Q-E9QGHbFSA"
+                     target="_blank"
+                    class="spotify-player"
+                 >
+
+                        <div class="album-art">
+                            🎀
+                        </div>
+
+
+                        <div class="music-controls">
+
+                            <div class="music-title">
+                                My favorite playlist
+                            </div>
+
+                            <div class="controls">
+
+                                <button onclick="previousSong(event)">
+                                    |◀
+                                </button>
+
+                                <button
+                                    class="play-button"
+                                    id="playButton"
+                                >
+                                    ▶
+                                </button>
+
+                                <button onclick="nextSong(event)">
+                                    ▶|
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+                </section>
+
+                <!-- GIF -->
+
+                <div class="gif-container">
+
+    <div class="gif-ribbons left-ribbons">
+        <span>🎀</span>
+        <span>🎀</span>
+        <span>🎀</span>
+    </div>
+
+    <img src="images/your-gif.gif" alt="Animated GIF">
+
+    <div class="gif-ribbons right-ribbons">
+        <span>🎀</span>
+        <span>🎀</span>
+        <span>🎀</span>
+    </div>
+
+</div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -4,15 +4,25 @@
 
 function sendAnonymousMessage() {
 
-    const message =
-        document.getElementById("anonymousMessage").value.trim();
+    const textarea = document.getElementById("anonymousMessage");
+    const message = textarea.value.trim();
 
     if (message === "") {
-
         alert("Write something first! 🌸");
-
         return;
     }
+
+    // Get existing messages
+    let messages = JSON.parse(localStorage.getItem("anonymousMessages")) || [];
+
+    // Add the new message
+    messages.push({
+        text: message,
+        date: new Date().toLocaleString()
+    });
+
+    // Save messages
+    localStorage.setItem("anonymousMessages", JSON.stringify(messages));
 
     alert(
         "Your anonymous message has been sent! 💌\n\n" +
@@ -20,7 +30,53 @@ function sendAnonymousMessage() {
         message
     );
 
-    document.getElementById("anonymousMessage").value = "";
+    // Clear textarea
+    textarea.value = "";
+
+    // Refresh displayed messages
+    displayAnonymousMessages();
+}
+
+function displayAnonymousMessages() {
+
+    const container = document.getElementById("messages-container");
+
+    if (!container) return;
+
+    const messages =
+        JSON.parse(localStorage.getItem("anonymousMessages")) || [];
+
+    container.innerHTML = "";
+
+    if (messages.length === 0) {
+        container.innerHTML =
+            '<p class="no-messages">No anonymous messages yet... 💌</p>';
+
+        return;
+    }
+
+    messages.forEach((message) => {
+
+        const messageElement = document.createElement("div");
+
+        messageElement.className = "anonymous-message";
+
+        messageElement.innerHTML = `
+            <p>${escapeHTML(message.text)}</p>
+            <small>${message.date}</small>
+        `;
+
+        container.appendChild(messageElement);
+    });
+}
+
+function escapeHTML(text) {
+
+    const div = document.createElement("div");
+
+    div.textContent = text;
+
+    return div.innerHTML;
 }
 
 
@@ -153,3 +209,7 @@ function copyDiscord(event) {
 
     alert("Discord username copied! ♡");
 }
+
+window.addEventListener("DOMContentLoaded", () => {
+    displayAnonymousMessages();
+});
